@@ -100,4 +100,13 @@ En un mundo donde la información es uno de los activos más valiosos, dominar l
  17487, 501–503. https://doi.org/10.48175/ijarsct-17487
 
 
+8. Recomendaciones
 
+	1. Utilizar algoritmos de cifrado modernos y reconocidos internacionalmente, como AES y RSA, evitando tecnologías obsoletas o vulnerables.
+	2. Emplear contraseñas seguras y únicas, combinando letras, números y caracteres especiales, además de utilizar gestores de contraseñas cuando sea posible.
+	3. Mantener actualizados los sistemas operativos y aplicaciones para corregir vulnerabilidades que puedan comprometer los mecanismos criptográficos.
+	4. Implementar autenticación multifactor (MFA) para añadir una capa adicional de seguridad en el acceso a sistemas y servicios.
+	5 .Proteger y administrar correctamente las claves criptográficas, ya que su pérdida o exposición puede comprometer la confidencialidad de la información.
+	6. Utilizar conexiones seguras (HTTPS, SSL/TLS o VPN) al transmitir información sensible a través de Internet.
+	7. Realizar copias de seguridad periódicas de la información crítica y almacenarlas de forma segura para prevenir la pérdida de datos.
+	8. Capacitar a los usuarios sobre buenas prácticas de ciberseguridad para reducir el riesgo de ataques como phishing, robo de credenciales o ingeniería social.
